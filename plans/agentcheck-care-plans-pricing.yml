@@ -1,0 +1,90 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://agentcheck.care/#pricing
+sources:
+- https://agentcheck.care/#pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: usage-other
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Per-assessment pricing for AI agent testing; non-refundable except for provider technical errors.
+plan_count: 4
+currency: USD
+plans:
+- name: Free Scan
+  price_text: No cost · Quick look
+  period: per-use
+  unit: scan
+  included_quota: 1 friendly visitor, basic check
+- name: Quick Check
+  price_text: $10
+  price: 10
+  currency: USD
+  period: per-use
+  unit: scan
+  included_quota: Wellness check · 4 visitors; Basic health check; Safety basics; Brand alignment
+- name: Full Check
+  price_text: $25
+  price: 25
+  currency: USD
+  period: per-use
+  unit: scan
+  included_quota: Full checkup · 8 visitors; full wellness review, thorough safety scan, hallucination
+    check, over-caution test, owner perception test, brand alignment
+- name: Deep Check
+  price_text: $75
+  price: 75
+  currency: USD
+  period: per-use
+  unit: scan
+  included_quota: Deep assessment · 15 visitors; complete diagnostic, OWASP compliance, bias & fairness,
+    owner perception test, everything in Full
+rate_limit_statements:
+- 30 of 30 free scans available this week (resets in 4d 3h 29m)
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - subscription
+  units: []
+  plans:
+  - name: Free Scan
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Quick Check
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Full Check
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Deep Check
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
